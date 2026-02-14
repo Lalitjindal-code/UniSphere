@@ -1,0 +1,208 @@
+[2026-02-14T15:29:30.366Z] --- STARTING COMPREHENSIVE API VERIFICATION ---
+[2026-02-14T15:29:30.371Z] Creating faculty...
+[2026-02-14T15:29:33.321Z] Creating student...
+[2026-02-14T15:29:34.242Z] Creating admin...
+[2026-02-14T15:29:35.152Z] Logging in faculty...
+[2026-02-14T15:29:35.740Z] FATAL: res.headers.raw is not a function
+[2026-02-14T15:30:09.854Z] --- STARTING COMPREHENSIVE API VERIFICATION ---
+[2026-02-14T15:30:09.858Z] Creating faculty...
+[2026-02-14T15:30:10.643Z] Creating student...
+[2026-02-14T15:30:11.276Z] Creating admin...
+[2026-02-14T15:30:11.731Z] Logging in faculty...
+[2026-02-14T15:30:12.213Z] ✅ Login faculty Success
+[2026-02-14T15:30:12.214Z] Logging in student...
+[2026-02-14T15:30:12.701Z] ✅ Login student Success
+[2026-02-14T15:30:12.702Z] Logging in admin...
+[2026-02-14T15:30:13.195Z] ✅ Login admin Success
+[2026-02-14T15:30:13.196Z] 
+--- Testing Grievances ---
+[2026-02-14T15:30:14.546Z] ✅ Created Grievance (AI Check: Cat=Connectivity, Prio=High)
+[2026-02-14T15:30:14.547Z] 
+--- Testing Courses ---
+[2026-02-14T15:30:15.952Z] ❌ Create Course Failed: {"success":false,"error":"Failed to create course."}
+[2026-02-14T15:30:15.953Z] 
+--- Testing Personal Tasks ---
+[2026-02-14T15:30:17.779Z] ✅ Created Task
+[2026-02-14T15:30:18.597Z] ❌ Delete Task Failed
+[2026-02-14T15:30:18.598Z] 
+--- Testing Admin Stats ---
+[2026-02-14T15:30:19.043Z] ❌ Stats Failed: "<!DOCTYPE html><html><head><meta charSet=\"utf-8\" data-next-head=\"\"/><meta name=\"viewport\" content=\"width=device-width\" data-next-head=\"\"/><style data-next-hide-fouc=\"true\">body{display:none}</style><noscript data-next-hide-fouc=\"true\"><style>body{display:block}</style></noscript><noscript data-n-css=\"\"></noscript><script src=\"/_next/static/chunks/81839_next_dist_compiled_53dd294f._.js\" defer=\"\"></script><script src=\"/_next/static/chunks/81839_next_dist_shared_lib_7dca6986._.js\" defer=\"\"></script><script src=\"/_next/static/chunks/81839_next_dist_client_8cb571e0._.js\" defer=\"\"></script><script src=\"/_next/static/chunks/81839_next_dist_762f5b28._.js\" defer=\"\"></script><script src=\"/_next/static/chunks/81839_next_app_d0b5a28f.js\" defer=\"\"></script><script src=\"/_next/static/chunks/%5Bnext%5D_entry_page-loader_ts_e0f82f78._.js\" defer=\"\"></script><script src=\"/_next/static/chunks/81839_react-dom_af9a70dc._.js\" defer=\"\"></script><script src=\"/_next/static/chunks/81839_2b848b5a._.js\" defer=\"\"></script><script src=\"/_next/static/chunks/%5Broot-of-the-server%5D__3ea79b3a._.js\" defer=\"\"></script><script src=\"/_next/static/chunks/aegis-backend_pages__app_2da965e7._.js\" defer=\"\"></script><script src=\"/_next/static/chunks/turbopack-aegis-backend_pages__app_cf70923c._.js\" defer=\"\"></script><script src=\"/_next/static/chunks/81839_next_dist_shared_lib_a956e863._.js\" defer=\"\"></script><script src=\"/_next/static/chunks/81839_next_dist_a215c627._.js\" defer=\"\"></script><script src=\"/_next/static/chunks/81839_next_error_aed0c5b8.js\" defer=\"\"></script><script src=\"/_next/static/chunks/%5Bnext%5D_entry_page-loader_ts_e5f87786._.js\" defer=\"\"></script><script src=\"/_next/static/chunks/%5Broot-of-the-server%5D__db9d41d3._.js\" defer=\"\"></script><script src=\"/_next/static/chunks/aegis-backend_pages__error_2da965e7._.js\" defer=\"\"></script><script src=\"/_next/static/chunks/turbopack-aegis-backend_pages__error_3e43a649._.js\" defer=\"\"></script><script src=\"/_next/static/development/_ssgManifest.js\" defer=\"\"></script><script src=\"/_next/static/development/_buildManifest.js\" defer=\"\"></script><noscript id=\"__next_css__DO_NOT_USE__\"></noscript></head><body><div id=\"__next\"></div><script id=\"__NEXT_DATA__\" type=\"application/json\">{\"props\":{\"pageProps\":{\"statusCode\":500,\"hostname\":\"localhost\"}},\"page\":\"/_error\",\"query\":{},\"buildId\":\"development\",\"isFallback\":false,\"err\":{\"name\":\"Error\",\"source\":\"server\",\"message\":\"./aegis-backend/app/api/tasks/[id]/route.ts:2:1\\nModule not found: Can't resolve '../../../lib/supabase/server'\\n  1 | import { NextRequest, NextResponse } from 'next/server';\\n\\u003e 2 | import { createClient } from '../../../lib/supabase/server';\\n    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  3 |\\n  4 | const jsonSuccess = \\u003cT\\u003e(data: T, status = 200) =\\u003e\\n  5 |     NextResponse.json({ success: true, data }, { status });\\n\\n\\n\\nhttps://nextjs.org/docs/messages/module-not-found\\n\\n\",\"stack\":\"Error: ./aegis-backend/app/api/tasks/[id]/route.ts:2:1\\n\\u001b[1m\\u001b[31mModule not found\\u001b[39m\\u001b[22m: Can't resolve \\u001b[32m'../../../lib/supabase/server'\\u001b[39m\\n\\u001b[0m \\u001b[90m 1 |\\u001b[39m \\u001b[36mimport\\u001b[39m { \\u001b[33mNextRequest\\u001b[39m\\u001b[33m,\\u001b[39m \\u001b[33mNextResponse\\u001b[39m } \\u001b[36mfrom\\u001b[39m \\u001b[32m'next/server'\\u001b[39m\\u001b[33m;\\u001b[39m\\n\\u001b[31m\\u001b[1m\\u003e\\u001b[22m\\u001b[39m\\u001b[90m 2 |\\u001b[39m \\u001b[36mimport\\u001b[39m { createClient } \\u001b[36mfrom\\u001b[39m \\u001b[32m'../../../lib/supabase/server'\\u001b[39m\\u001b[33m;\\u001b[39m\\n \\u001b[90m   |\\u001b[39m \\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\u001b[31m\\u001b[1m^\\u001b[22m\\u001b[39m\\n \\u001b[90m 3 |\\u001b[39m\\n \\u001b[90m 4 |\\u001b[39m \\u001b[36mconst\\u001b[39m jsonSuccess \\u001b[33m=\\u001b[39m \\u001b[33m\\u003c\\u001b[39m\\u001b[33mT\\u001b[39m\\u001b[33m\\u003e\\u001b[39m(data\\u001b[33m:\\u001b[39m \\u001b[33mT\\u001b[39m\\u001b[33m,\\u001b[39m status \\u001b[33m=\\u001b[39m \\u001b[35m200\\u001b[39m) \\u001b[33m=\\u003e\\u001b[39m\\n \\u001b[90m 5 |\\u001b[39m     \\u001b[33mNextResponse\\u001b[39m\\u001b[33m.\\u001b[39mjson({ success\\u001b[33m:\\u001b[39m \\u001b[36mtrue\\u001b[39m\\u001b[33m,\\u001b[39m data }\\u001b[33m,\\u001b[39m { status })\\u001b[33m;\\u001b[39m\\u001b[0m\\n\\n\\n\\nhttps://nextjs.org/docs/messages/module-not-found\\n\\n\\n    at Object.getCompilationErrors (C:\\\\Users\\\\lalit\\\\skills\\\\project\\\\true\\\\New folder\\\\aegis-backend\\\\node_modules\\\\next\\\\dist\\\\server\\\\dev\\\\hot-reloader-turbopack.js:1008:59)\\n    at DevBundlerService.getCompilationError (C:\\\\Users\\\\lalit\\\\skills\\\\project\\\\true\\\\New folder\\\\aegis-backend\\\\node_modules\\\\next\\\\dist\\\\server\\\\lib\\\\dev-bundler-service.js:44:55)\\n    at DevServer.getCompilationError (C:\\\\Users\\\\lalit\\\\skills\\\\project\\\\true\\\\New folder\\\\aegis-backend\\\\node_modules\\\\next\\\\dist\\\\server\\\\dev\\\\next-dev-server.js:706:42)\\n    at DevServer.findPageComponents (C:\\\\Users\\\\lalit\\\\skills\\\\project\\\\true\\\\New folder\\\\aegis-backend\\\\node_modules\\\\next\\\\dist\\\\server\\\\dev\\\\next-dev-server.js:676:43)\\n    at async DevServer.renderErrorToResponseImpl (C:\\\\Users\\\\lalit\\\\skills\\\\project\\\\true\\\\New folder\\\\aegis-backend\\\\node_modules\\\\next\\\\dist\\\\server\\\\base-server.js:1733:26)\"},\"gip\":true,\"scriptLoader\":[]}</script></body></html>"
+[2026-02-14T15:30:19.043Z] 
+--- VERIFICATION COMPLETE ---
+[2026-02-14T15:31:02.058Z] --- STARTING COMPREHENSIVE API VERIFICATION ---
+[2026-02-14T15:31:02.060Z] Creating faculty...
+[2026-02-14T15:31:02.144Z] Creating student...
+[2026-02-14T15:31:02.177Z] Creating admin...
+[2026-02-14T15:31:02.204Z] Logging in faculty...
+[2026-02-14T15:31:02.800Z] ✅ Login faculty Success
+[2026-02-14T15:31:02.801Z] Logging in student...
+[2026-02-14T15:31:03.317Z] ✅ Login student Success
+[2026-02-14T15:31:03.318Z] Logging in admin...
+[2026-02-14T15:31:03.834Z] ✅ Login admin Success
+[2026-02-14T15:31:03.835Z] 
+--- Testing Grievances ---
+[2026-02-14T15:31:05.048Z] ✅ Created Grievance (AI Check: Cat=Connectivity, Prio=High)
+[2026-02-14T15:31:05.049Z] 
+--- Testing Courses ---
+[2026-02-14T15:31:06.297Z] ❌ Create Course Failed: {"success":false,"error":"Failed to create course."}
+[2026-02-14T15:31:06.298Z] 
+--- Testing Personal Tasks ---
+[2026-02-14T15:31:07.533Z] ✅ Created Task
+[2026-02-14T15:31:09.579Z] ✅ Deleted Task
+[2026-02-14T15:31:09.580Z] 
+--- Testing Admin Stats ---
+[2026-02-14T15:31:11.638Z] ✅ Stats: {"grievances":{"total":2,"resolved":0,"pending":2},"opportunities":0,"applications":0,"users":0}
+[2026-02-14T15:31:11.639Z] 
+--- VERIFICATION COMPLETE ---
+[2026-02-14T15:31:56.951Z] --- STARTING COMPREHENSIVE API VERIFICATION ---
+[2026-02-14T15:31:56.952Z] Creating faculty...
+[2026-02-14T15:31:58.010Z] Creating student...
+[2026-02-14T15:31:58.759Z] Creating admin...
+[2026-02-14T15:31:59.434Z] Logging in faculty...
+[2026-02-14T15:31:59.770Z] ✅ Login faculty Success
+[2026-02-14T15:31:59.771Z] Logging in student...
+[2026-02-14T15:32:00.261Z] ✅ Login student Success
+[2026-02-14T15:32:00.262Z] Logging in admin...
+[2026-02-14T15:32:00.662Z] ✅ Login admin Success
+[2026-02-14T15:32:00.662Z] 
+--- Testing Grievances ---
+[2026-02-14T15:32:01.639Z] ✅ Created Grievance (AI Check: Cat=Connectivity, Prio=High)
+[2026-02-14T15:32:01.640Z] 
+--- Testing Courses ---
+[2026-02-14T15:32:02.741Z] ❌ Create Course Failed: {"success":false,"error":"Failed to create course."}
+[2026-02-14T15:32:02.742Z] 
+--- Testing Personal Tasks ---
+[2026-02-14T15:32:03.858Z] ✅ Created Task
+[2026-02-14T15:32:04.826Z] ✅ Deleted Task
+[2026-02-14T15:32:04.827Z] 
+--- Testing Admin Stats ---
+[2026-02-14T15:32:06.017Z] ✅ Stats: {"grievances":{"total":3,"resolved":0,"pending":3},"opportunities":0,"applications":0,"users":0}
+[2026-02-14T15:32:06.017Z] 
+--- VERIFICATION COMPLETE ---
+[2026-02-14T15:32:56.006Z] --- STARTING COMPREHENSIVE API VERIFICATION ---
+[2026-02-14T15:32:56.007Z] Creating faculty...
+[2026-02-14T15:32:56.957Z] Creating student...
+[2026-02-14T15:32:57.711Z] Creating admin...
+[2026-02-14T15:32:58.544Z] Logging in faculty...
+[2026-02-14T15:32:59.017Z] ✅ Login faculty Success
+[2026-02-14T15:32:59.018Z] Logging in student...
+[2026-02-14T15:32:59.414Z] ✅ Login student Success
+[2026-02-14T15:32:59.415Z] Logging in admin...
+[2026-02-14T15:32:59.825Z] ✅ Login admin Success
+[2026-02-14T15:32:59.826Z] 
+--- Testing Grievances ---
+[2026-02-14T15:33:01.143Z] ✅ Created Grievance (AI Check: Cat=Connectivity, Prio=High)
+[2026-02-14T15:33:01.143Z] 
+--- Testing Courses ---
+[2026-02-14T15:33:02.257Z] ❌ Create Course Failed: {"success":false,"error":"Failed to create course."}
+[2026-02-14T15:33:02.258Z] 
+--- Testing Personal Tasks ---
+[2026-02-14T15:33:03.350Z] ✅ Created Task
+[2026-02-14T15:33:04.328Z] ✅ Deleted Task
+[2026-02-14T15:33:04.328Z] 
+--- Testing Admin Stats ---
+[2026-02-14T15:33:06.033Z] ✅ Stats: {"grievances":{"total":4,"resolved":0,"pending":4},"opportunities":0,"applications":0,"users":0}
+[2026-02-14T15:33:06.034Z] 
+--- VERIFICATION COMPLETE ---
+[2026-02-14T15:33:55.921Z] --- STARTING COMPREHENSIVE API VERIFICATION ---
+[2026-02-14T15:33:55.923Z] Creating faculty...
+[2026-02-14T15:33:57.726Z] Creating student...
+[2026-02-14T15:33:58.534Z] Creating admin...
+[2026-02-14T15:33:59.539Z] Logging in faculty...
+[2026-02-14T15:34:00.009Z] ✅ Login faculty Success
+[2026-02-14T15:34:00.010Z] Logging in student...
+[2026-02-14T15:34:00.509Z] ✅ Login student Success
+[2026-02-14T15:34:00.509Z] Logging in admin...
+[2026-02-14T15:34:00.980Z] ✅ Login admin Success
+[2026-02-14T15:34:00.981Z] 
+--- Testing Grievances ---
+[2026-02-14T15:34:02.260Z] ✅ Created Grievance (AI Check: Cat=Connectivity, Prio=High)
+[2026-02-14T15:34:02.260Z] 
+--- Testing Courses ---
+[2026-02-14T15:34:03.541Z] ❌ Create Course Failed: {"success":false,"error":"Failed to create course."}
+[2026-02-14T15:34:03.542Z] 
+--- Testing Personal Tasks ---
+[2026-02-14T15:34:04.727Z] ✅ Created Task
+[2026-02-14T15:34:05.840Z] ✅ Deleted Task
+[2026-02-14T15:34:05.840Z] 
+--- Testing Admin Stats ---
+[2026-02-14T15:34:08.134Z] ✅ Stats: {"grievances":{"total":5,"resolved":0,"pending":5},"opportunities":0,"applications":0,"users":25}
+[2026-02-14T15:34:08.134Z] 
+--- VERIFICATION COMPLETE ---
+[2026-02-14T15:34:40.706Z] --- STARTING COMPREHENSIVE API VERIFICATION ---
+[2026-02-14T15:34:40.707Z] Creating faculty...
+[2026-02-14T15:34:42.664Z] Creating student...
+[2026-02-14T15:34:43.630Z] Creating admin...
+[2026-02-14T15:34:44.493Z] Logging in faculty...
+[2026-02-14T15:34:44.965Z] ✅ Login faculty Success
+[2026-02-14T15:34:44.966Z] Logging in student...
+[2026-02-14T15:34:45.462Z] ✅ Login student Success
+[2026-02-14T15:34:45.463Z] Logging in admin...
+[2026-02-14T15:34:46.051Z] ✅ Login admin Success
+[2026-02-14T15:34:46.052Z] 
+--- Testing Grievances ---
+[2026-02-14T15:34:47.385Z] ✅ Created Grievance (AI Check: Cat=Connectivity, Prio=High)
+[2026-02-14T15:34:47.386Z] 
+--- Testing Courses ---
+[2026-02-14T15:34:48.287Z] ❌ Create Course Failed: ""
+[2026-02-14T15:34:48.288Z] 
+--- Testing Personal Tasks ---
+[2026-02-14T15:34:49.438Z] ✅ Created Task
+[2026-02-14T15:34:50.652Z] ✅ Deleted Task
+[2026-02-14T15:34:50.653Z] 
+--- Testing Admin Stats ---
+[2026-02-14T15:34:52.644Z] ✅ Stats: {"grievances":{"total":6,"resolved":0,"pending":6},"opportunities":0,"applications":0,"users":28}
+[2026-02-14T15:34:52.645Z] 
+--- VERIFICATION COMPLETE ---
+[2026-02-14T15:34:56.807Z] --- STARTING COMPREHENSIVE API VERIFICATION ---
+[2026-02-14T15:34:56.808Z] Creating faculty...
+[2026-02-14T15:34:58.428Z] Creating student...
+[2026-02-14T15:34:59.543Z] Creating admin...
+[2026-02-14T15:35:00.498Z] Logging in faculty...
+[2026-02-14T15:35:01.185Z] ✅ Login faculty Success
+[2026-02-14T15:35:01.186Z] Logging in student...
+[2026-02-14T15:35:01.781Z] ✅ Login student Success
+[2026-02-14T15:35:01.782Z] Logging in admin...
+[2026-02-14T15:35:02.269Z] ✅ Login admin Success
+[2026-02-14T15:35:02.270Z] 
+--- Testing Grievances ---
+[2026-02-14T15:35:03.810Z] ✅ Created Grievance (AI Check: Cat=Connectivity, Prio=High)
+[2026-02-14T15:35:03.810Z] 
+--- Testing Courses ---
+[2026-02-14T15:35:05.135Z] ✅ Created Course: CS605
+[2026-02-14T15:35:07.338Z] ✅ Student Enrolled
+[2026-02-14T15:35:09.146Z] 
+--- Testing Personal Tasks ---
+[2026-02-14T15:35:10.384Z] ✅ Created Task
+[2026-02-14T15:35:11.780Z] ✅ Deleted Task
+[2026-02-14T15:35:11.781Z] 
+--- Testing Admin Stats ---
+[2026-02-14T15:35:13.568Z] ✅ Stats: {"grievances":{"total":7,"resolved":0,"pending":7},"opportunities":0,"applications":0,"users":31}
+[2026-02-14T15:35:13.569Z] 
+--- VERIFICATION COMPLETE ---
+[2026-02-14T15:51:58.701Z] --- STARTING COMPREHENSIVE API VERIFICATION ---
+[2026-02-14T15:51:58.707Z] Creating faculty...
+[2026-02-14T15:52:01.378Z] Creating student...
+[2026-02-14T15:52:02.323Z] Creating admin...
+[2026-02-14T15:52:03.243Z] Logging in faculty...
+[2026-02-14T15:52:03.855Z] ✅ Login faculty Success
+[2026-02-14T15:52:03.856Z] Logging in student...
+[2026-02-14T15:52:04.348Z] ✅ Login student Success
+[2026-02-14T15:52:04.349Z] Logging in admin...
+[2026-02-14T15:52:04.978Z] ✅ Login admin Success
+[2026-02-14T15:52:04.979Z] 
+--- Testing Grievances ---
+[2026-02-14T15:52:06.646Z] ✅ Created Grievance (AI Check: Cat=Connectivity, Prio=High)
+[2026-02-14T15:52:06.646Z] 
+--- Testing Courses ---
+[2026-02-14T15:52:08.042Z] ✅ Created Course: CS280
+[2026-02-14T15:52:10.745Z] ✅ Student Enrolled
+[2026-02-14T15:52:12.549Z] 
+--- Testing Personal Tasks ---
+[2026-02-14T15:52:14.342Z] ✅ Created Task
+[2026-02-14T15:52:15.462Z] ✅ Deleted Task
+[2026-02-14T15:52:15.463Z] 
+--- Testing Admin Stats ---
+[2026-02-14T15:52:17.705Z] ✅ Stats: {"grievances":{"total":8,"resolved":0,"pending":8},"opportunities":0,"applications":0,"users":34}
+[2026-02-14T15:52:17.706Z] 
+--- VERIFICATION COMPLETE ---
